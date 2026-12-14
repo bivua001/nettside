@@ -1,0 +1,32 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+
+    <title>Download Flask!</title>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <div class="row">
+            <h1>Spill</h1>
+            <h1>Klikk på nedlast for å laste ned spillet</h1>
+             <img src="/static/Skjermbilde 2026-12-07 110901.png" alt="Cat image" width="20%" height="auto" />
+
+    <script src="/static/serve.js" charset="utf-8"></script>
+            <a class="btn btn-success"
+               href="{{ url_for('download') }}">
+               <button type="button">Nedlast</button>
+            </a>
+            <h1 class="mt-3">
+                Nedlastinger: {{ nedlastinger }}
+            </h4>
+        </div>
+    </div>
+</body>
+</html>
